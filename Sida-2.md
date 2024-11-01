@@ -1,0 +1,1 @@
+Aspire ligger på http://0.0.0.0:18888/structuredlogs
